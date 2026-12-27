@@ -1,0 +1,29 @@
+name: Markdownlint
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONUTF8: "1"
+
+concurrency:
+  group: md-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  markdownlint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Markdownlint
+        run: npx --yes markdownlint-cli2 README.md
+      - name: Typos
+        uses: crate-ci/typos@v1.53.0
+      - name: Links (lychee)
+        uses: lycheeverse/lychee-action@v2.9.0
+        with:
+          args: --config .lychee.toml --no-progress README.md
