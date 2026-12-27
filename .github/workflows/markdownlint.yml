@@ -15,7 +15,7 @@ jobs:
   markdownlint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Markdownlint
         run: npx --yes markdownlint-cli2 README.md
       - name: Typos
