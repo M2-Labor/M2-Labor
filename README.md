@@ -27,7 +27,7 @@ Desenvolvedor com foco em **IA aplicada à produtividade**: LLMs, automações, 
 
 **PoCs validados com execução real:** [llm-structured-output](https://github.com/M2-Labor/snippet_llm-structured-output) · [webhook-llm-save](https://github.com/M2-Labor/snippet_webhook-llm-save) · [stripe-checkout-sandbox](https://github.com/M2-Labor/snippet_stripe-checkout-sandbox) (cada um com `POC.md`)
 
-**Método anti-vibecoding:** [AI First Dev Framework — M2 (visão pública)](https://github.com/M2-Labor/ai-first-dev-framework-method-m2) — método próprio: 7 etapas, gates determinísticos, evidência real e HITL. Canon completo e runner são privados.
+**Método anti-vibecoding:** [AI First Dev Framework — M2 (visão pública)](https://github.com/M2-Labor/ai-first-dev-framework-m2) — método próprio: 7 etapas, gates determinísticos, evidência real e HITL. Canon completo e runner são privados.
 
 ## Portfólio — 27 snippets executáveis + 1 P&D + 1 MVP
 
