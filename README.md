@@ -23,7 +23,9 @@ Desenvolvedor com foco em **IA aplicada à produtividade**: LLMs, automações, 
 
 **Case em destaque (IP&D):** [da dor operacional à automação medida (P2P)](docs/CASE-IPD-p2p.md)
 
-## Portfólio — 27 snippets executáveis + 1 P&D
+**PoCs validados com execução real:** [llm-structured-output](https://github.com/M2-Labor/snippet_llm-structured-output) · [webhook-llm-save](https://github.com/M2-Labor/snippet_webhook-llm-save) · [stripe-checkout-sandbox](https://github.com/M2-Labor/snippet_stripe-checkout-sandbox) (cada um com `POC.md`)
+
+## Portfólio — 27 snippets executáveis + 1 P&D + 1 MVP
 
 ### IA e desenvolvimento (Vaga 1)
 
@@ -67,6 +69,7 @@ Desenvolvedor com foco em **IA aplicada à produtividade**: LLMs, automações, 
 | 26 | [spec-tdd-slice](https://github.com/M2-Labor/snippet_spec-tdd-slice) | Spec → plano → tasks → TDD (red → green documentado) |
 | 27 | [integracao-erp-sync](https://github.com/M2-Labor/snippet_integracao-erp-sync) | Sincronização idempotente com ERP/CRM + reconciliação |
 | 32 | [web-app-minimal](https://github.com/M2-Labor/snippet_web-app-minimal) | HTML + JavaScript com validação e testes (Node) |
+| MVP | `mvp-triagem-chamados` *(em publicação)* | Formulário HTML/JS → API HTTP → classificação → SQLite (evolui 25 + 32 + 09) |
 
 Cada repo tem README com **"Em 30 segundos"** (problema → decisão → prova → limitação), **output real colado**, **análise do que funcionou e do que não**, **limitações declaradas**, configuração de linters e **CI**.
 
