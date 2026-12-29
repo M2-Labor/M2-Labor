@@ -19,7 +19,7 @@ Desenvolvedor com foco em **IA aplicada à produtividade**: LLMs, automações, 
 
 **Assistente de TI / Desenvolvedor Júnior IA:** [llm-structured-output](https://github.com/M2-Labor/snippet_llm-structured-output) · [webhook-llm-save](https://github.com/M2-Labor/snippet_webhook-llm-save) · [ai-code-review-diff](https://github.com/M2-Labor/snippet_ai-code-review-diff) · [stripe-checkout-sandbox](https://github.com/M2-Labor/snippet_stripe-checkout-sandbox) · [agente-tool-calling](https://github.com/M2-Labor/snippet_agente-tool-calling) · [prompt-injection-guard](https://github.com/M2-Labor/snippet_prompt-injection-guard)
 
-**Gestor de IP&D com foco em IA:** [mapeamento-processo](https://github.com/M2-Labor/snippet_mapeamento-processo) · [backlog-priorizacao](https://github.com/M2-Labor/snippet_backlog-priorizacao) · [lgpd-governanca](https://github.com/M2-Labor/snippet_lgpd-governanca) · [automacao-n8n](https://github.com/M2-Labor/snippet_automacao-n8n) · [pop-documentacao](https://github.com/M2-Labor/snippet_pop-documentacao) · [b2g-licitacoes-pesquisa](https://github.com/M2-Labor/snippet_b2g-licitacoes-pesquisa)
+**Gestor de IP&D com foco em IA:** [mapeamento-processo](https://github.com/M2-Labor/snippet_mapeamento-processo) · [backlog-priorizacao](https://github.com/M2-Labor/snippet_backlog-priorizacao) · [lgpd-governanca](https://github.com/M2-Labor/snippet_lgpd-governanca) · `automacao-n8n` · `pop-documentacao` · `b2g-licitacoes-pesquisa` *(3 repositórios em publicação)*
 
 **Case em destaque (IP&D):** [da dor operacional à automação medida (P2P)](docs/CASE-IPD-p2p.md)
 
@@ -52,11 +52,11 @@ Desenvolvedor com foco em **IA aplicada à produtividade**: LLMs, automações, 
 | 16 | [mapeamento-processo](https://github.com/M2-Labor/snippet_mapeamento-processo) | Ciclo, gargalo, retrabalho e horas automatizáveis a partir de eventos |
 | 17 | [backlog-priorizacao](https://github.com/M2-Labor/snippet_backlog-priorizacao) | Priorização RICE + KPIs de entrega por status e esforço |
 | 18 | [lgpd-governanca](https://github.com/M2-Labor/snippet_lgpd-governanca) | LGPD: PII, anonimização, pseudonimização, retenção e auditoria |
-| 19 | [dashboard-bi](https://github.com/M2-Labor/snippet_dashboard-bi) | SQL agregado + dashboard HTML/SVG standalone |
-| 20 | [automacao-n8n](https://github.com/M2-Labor/snippet_automacao-n8n) | Workflow n8n versionado + validador estrutural |
-| 21 | [avaliacao-fornecedor](https://github.com/M2-Labor/snippet_avaliacao-fornecedor) | Scorecard ponderado de fornecedores + ranking |
-| 22 | [pop-documentacao](https://github.com/M2-Labor/snippet_pop-documentacao) | POP com seções obrigatórias + checklist de treinamento |
-| 31 | [b2g-licitacoes-pesquisa](https://github.com/M2-Labor/snippet_b2g-licitacoes-pesquisa) | P&D sobre automação com IA para licitações/B2G (estudo, prompt de deep research) |
+| 19 | `dashboard-bi` | SQL agregado + dashboard HTML/SVG standalone *(em publicação)* |
+| 20 | `automacao-n8n` | Workflow n8n versionado + validador estrutural *(em publicação)* |
+| 21 | `avaliacao-fornecedor` | Scorecard ponderado de fornecedores + ranking *(em publicação)* |
+| 22 | `pop-documentacao` | POP com seções obrigatórias + checklist de treinamento *(em publicação)* |
+| 31 | `b2g-licitacoes-pesquisa` | P&D sobre automação com IA para licitações/B2G (estudo, prompt de deep research) *(em publicação)* |
 
 Cada repo tem README com **"Em 30 segundos"** (problema → decisão → prova → limitação), **output real colado**, **análise do que funcionou e do que não**, **limitações declaradas**, configuração de linters e **CI**.
 
