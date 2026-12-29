@@ -21,6 +21,8 @@ Desenvolvedor com foco em **IA aplicada à produtividade**: LLMs, automações, 
 
 **Gestor de IP&D com foco em IA:** [mapeamento-processo](https://github.com/M2-Labor/snippet_mapeamento-processo) · [backlog-priorizacao](https://github.com/M2-Labor/snippet_backlog-priorizacao) · [lgpd-governanca](https://github.com/M2-Labor/snippet_lgpd-governanca) · [automacao-n8n](https://github.com/M2-Labor/snippet_automacao-n8n) · [pop-documentacao](https://github.com/M2-Labor/snippet_pop-documentacao) · [b2g-licitacoes-pesquisa](https://github.com/M2-Labor/snippet_b2g-licitacoes-pesquisa)
 
+**Case em destaque (IP&D):** [da dor operacional à automação medida (P2P)](docs/CASE-IPD-p2p.md)
+
 ## Portfólio — 22 snippets executáveis + 1 P&D
 
 ### IA e desenvolvimento (Vaga 1)
