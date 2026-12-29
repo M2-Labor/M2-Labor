@@ -1,6 +1,6 @@
-![Banner](assets/banner.svg)
-
 # Olá 👋
+
+![Banner](assets/banner.svg)
 
 [![Markdownlint](https://github.com/M2-Labor/M2-Labor/actions/workflows/markdownlint.yml/badge.svg)](https://github.com/M2-Labor/M2-Labor/actions/workflows/markdownlint.yml)
 
