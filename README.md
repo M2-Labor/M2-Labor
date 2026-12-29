@@ -32,7 +32,7 @@ Desenvolvedor com foco em **IA aplicada à produtividade**: LLMs, automações, 
 | 01 | [api-rest-get](https://github.com/M2-Labor/snippet_api-rest-get) | Consumo de API REST com tratamento de erro (timeout, HTTP, rede) |
 | 02 | [webhook-receiver](https://github.com/M2-Labor/snippet_webhook-receiver) | Receber webhook e tratar payload inválido sem quebrar |
 | 03 | [llm-structured-output](https://github.com/M2-Labor/snippet_llm-structured-output) | LLM com saída JSON validada por Pydantic + fallback |
-| 04 | [prompt-ab-test](https://github.com/M2-Labor/snippet_prompt-ab-test) | Comparação quantitativa de prompts (v1 9/10 → v2 10/10) |
+| 04 | [prompt-ab-test](https://github.com/M2-Labor/snippet_prompt-ab-test) | A/B quantitativo de prompts (v1 9/10 → v2 10/10) + biblioteca versionada de prompts |
 | 05 | [webhook-llm-save](https://github.com/M2-Labor/snippet_webhook-llm-save) | Fluxo end-to-end: webhook → LLM → CSV |
 | 06 | [ai-code-review-diff](https://github.com/M2-Labor/snippet_ai-code-review-diff) | Revisar código gerado por IA: 3 bugs achados, corrigidos, testados |
 | 07 | [webhook-hmac-validator](https://github.com/M2-Labor/snippet_webhook-hmac-validator) | Validação HMAC-SHA256 de webhook (timing-safe + replay protection) |
@@ -49,14 +49,24 @@ Desenvolvedor com foco em **IA aplicada à produtividade**: LLMs, automações, 
 
 | # | Repositório | O que prova |
 | --- | --- | --- |
-| 16 | [mapeamento-processo](https://github.com/M2-Labor/snippet_mapeamento-processo) | Ciclo, gargalo, retrabalho e horas automatizáveis a partir de eventos |
-| 17 | [backlog-priorizacao](https://github.com/M2-Labor/snippet_backlog-priorizacao) | Priorização RICE + KPIs de entrega por status e esforço |
-| 18 | [lgpd-governanca](https://github.com/M2-Labor/snippet_lgpd-governanca) | LGPD: PII, anonimização, pseudonimização, retenção e auditoria |
+| 16 | [mapeamento-processo](https://github.com/M2-Labor/snippet_mapeamento-processo) | Ciclo, gargalo, retrabalho, horas automatizáveis + 1-pager executivo |
+| 17 | [backlog-priorizacao](https://github.com/M2-Labor/snippet_backlog-priorizacao) | Priorização RICE + KPIs + métricas Kanban (lead/cycle time, throughput, WIP) |
+| 18 | [lgpd-governanca](https://github.com/M2-Labor/snippet_lgpd-governanca) | LGPD: PII, anonimização, retenção, auditoria e logs estruturados JSON |
 | 19 | `dashboard-bi` | SQL agregado + dashboard HTML/SVG standalone *(em publicação)* |
 | 20 | `automacao-n8n` | Workflow n8n versionado + validador estrutural *(em publicação)* |
 | 21 | `avaliacao-fornecedor` | Scorecard ponderado de fornecedores + ranking *(em publicação)* |
 | 22 | `pop-documentacao` | POP com seções obrigatórias + checklist de treinamento *(em publicação)* |
 | 31 | `b2g-licitacoes-pesquisa` | P&D sobre automação com IA para licitações/B2G (estudo, prompt de deep research) *(em publicação)* |
+
+### Extensões criadas (em publicação)
+
+| # | Repositório | O que prova |
+| --- | --- | --- |
+| 23 | `controle-acesso-backup` | RBAC, hash de senha PBKDF2 e backup com checksum SHA-256 |
+| 25 | `triagem-demandas-ia` | Triagem de demandas com LLM estruturado + fallback HITL |
+| 26 | `spec-tdd-slice` | Spec → plano → tasks → TDD (red → green documentado) |
+| 27 | `integracao-erp-sync` | Sincronização idempotente com ERP/CRM + reconciliação |
+| 32 | `web-app-minimal` | HTML + JavaScript com validação e testes (Node) |
 
 Cada repo tem README com **"Em 30 segundos"** (problema → decisão → prova → limitação), **output real colado**, **análise do que funcionou e do que não**, **limitações declaradas**, configuração de linters e **CI**.
 
