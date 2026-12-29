@@ -19,11 +19,11 @@ Desenvolvedor com foco em **IA aplicada à produtividade**: LLMs, automações, 
 
 **Assistente de TI / Desenvolvedor Júnior IA:** [llm-structured-output](https://github.com/M2-Labor/snippet_llm-structured-output) · [webhook-llm-save](https://github.com/M2-Labor/snippet_webhook-llm-save) · [ai-code-review-diff](https://github.com/M2-Labor/snippet_ai-code-review-diff) · [stripe-checkout-sandbox](https://github.com/M2-Labor/snippet_stripe-checkout-sandbox) · [agente-tool-calling](https://github.com/M2-Labor/snippet_agente-tool-calling) · [prompt-injection-guard](https://github.com/M2-Labor/snippet_prompt-injection-guard)
 
-**Gestor de IP&D com foco em IA:** [mapeamento-processo](https://github.com/M2-Labor/snippet_mapeamento-processo) · [backlog-priorizacao](https://github.com/M2-Labor/snippet_backlog-priorizacao) · [lgpd-governanca](https://github.com/M2-Labor/snippet_lgpd-governanca) · `automacao-n8n` · `pop-documentacao` · `b2g-licitacoes-pesquisa` *(3 repositórios em publicação)*
+**Gestor de IP&D com foco em IA:** [mapeamento-processo](https://github.com/M2-Labor/snippet_mapeamento-processo) · [backlog-priorizacao](https://github.com/M2-Labor/snippet_backlog-priorizacao) · [lgpd-governanca](https://github.com/M2-Labor/snippet_lgpd-governanca) · [automacao-n8n](https://github.com/M2-Labor/snippet_automacao-n8n) · [pop-documentacao](https://github.com/M2-Labor/snippet_pop-documentacao) · [b2g-licitacoes-pesquisa](https://github.com/M2-Labor/snippet_b2g-licitacoes-pesquisa)
 
 **Case em destaque (IP&D):** [da dor operacional à automação medida (P2P)](docs/CASE-IPD-p2p.md)
 
-## Portfólio — 22 snippets executáveis + 1 P&D
+## Portfólio — 27 snippets executáveis + 1 P&D
 
 ### IA e desenvolvimento (Vaga 1)
 
@@ -52,37 +52,38 @@ Desenvolvedor com foco em **IA aplicada à produtividade**: LLMs, automações, 
 | 16 | [mapeamento-processo](https://github.com/M2-Labor/snippet_mapeamento-processo) | Ciclo, gargalo, retrabalho, horas automatizáveis + 1-pager executivo |
 | 17 | [backlog-priorizacao](https://github.com/M2-Labor/snippet_backlog-priorizacao) | Priorização RICE + KPIs + métricas Kanban (lead/cycle time, throughput, WIP) |
 | 18 | [lgpd-governanca](https://github.com/M2-Labor/snippet_lgpd-governanca) | LGPD: PII, anonimização, retenção, auditoria e logs estruturados JSON |
-| 19 | `dashboard-bi` | SQL agregado + dashboard HTML/SVG standalone *(em publicação)* |
-| 20 | `automacao-n8n` | Workflow n8n versionado + validador estrutural *(em publicação)* |
-| 21 | `avaliacao-fornecedor` | Scorecard ponderado de fornecedores + ranking *(em publicação)* |
-| 22 | `pop-documentacao` | POP com seções obrigatórias + checklist de treinamento *(em publicação)* |
-| 31 | `b2g-licitacoes-pesquisa` | P&D sobre automação com IA para licitações/B2G (estudo, prompt de deep research) *(em publicação)* |
+| 19 | [dashboard-bi](https://github.com/M2-Labor/snippet_dashboard-bi) | SQL agregado + dashboard HTML/SVG standalone |
+| 20 | [automacao-n8n](https://github.com/M2-Labor/snippet_automacao-n8n) | Workflow n8n versionado + validador estrutural |
+| 21 | [avaliacao-fornecedor](https://github.com/M2-Labor/snippet_avaliacao-fornecedor) | Scorecard ponderado de fornecedores + ranking |
+| 22 | [pop-documentacao](https://github.com/M2-Labor/snippet_pop-documentacao) | POP com seções obrigatórias + checklist de treinamento |
+| 31 | [b2g-licitacoes-pesquisa](https://github.com/M2-Labor/snippet_b2g-licitacoes-pesquisa) | P&D sobre automação com IA para licitações/B2G (estudo, prompt de deep research) |
 
-### Extensões criadas (em publicação)
+### Extensões
 
 | # | Repositório | O que prova |
 | --- | --- | --- |
-| 23 | `controle-acesso-backup` | RBAC, hash de senha PBKDF2 e backup com checksum SHA-256 |
-| 25 | `triagem-demandas-ia` | Triagem de demandas com LLM estruturado + fallback HITL |
-| 26 | `spec-tdd-slice` | Spec → plano → tasks → TDD (red → green documentado) |
-| 27 | `integracao-erp-sync` | Sincronização idempotente com ERP/CRM + reconciliação |
-| 32 | `web-app-minimal` | HTML + JavaScript com validação e testes (Node) |
+| 23 | [controle-acesso-backup](https://github.com/M2-Labor/snippet_controle-acesso-backup) | RBAC, hash de senha PBKDF2 e backup com checksum SHA-256 |
+| 25 | [triagem-demandas-ia](https://github.com/M2-Labor/snippet_triagem-demandas-ia) | Triagem de demandas com LLM estruturado + fallback HITL |
+| 26 | [spec-tdd-slice](https://github.com/M2-Labor/snippet_spec-tdd-slice) | Spec → plano → tasks → TDD (red → green documentado) |
+| 27 | [integracao-erp-sync](https://github.com/M2-Labor/snippet_integracao-erp-sync) | Sincronização idempotente com ERP/CRM + reconciliação |
+| 32 | [web-app-minimal](https://github.com/M2-Labor/snippet_web-app-minimal) | HTML + JavaScript com validação e testes (Node) |
 
 Cada repo tem README com **"Em 30 segundos"** (problema → decisão → prova → limitação), **output real colado**, **análise do que funcionou e do que não**, **limitações declaradas**, configuração de linters e **CI**.
 
 ## Qualidade — linters e CI
 
-Os 22 snippets têm:
+Os snippets Python (01–22 + extensões 23, 25, 26, 27) têm:
 
-- `run.py` — 1 comando para executar (venv + dependências quando há `requirements.txt`; stdlib-only nos 09–22)
+- `run.py` — 1 comando para executar (venv + dependências quando há `requirements.txt`; stdlib-only nos 09–27)
 - `ruff.toml` — lint Python (`ruff check .`)
 - `pyrightconfig.json` — type-check (Pylance)
 - `.markdownlint.json` + `typos.toml` + `.lychee.toml` — README, ortografia e links
 - **bandit** (SAST) + **pip-audit** (vulnerabilidades) quando há dependências
 - `pre-commit`, `CONTRIBUTING.md`, template de PR, dependabot e LICENSE MIT
-- `.github/workflows/ci.yml` — **matrix Ubuntu + Windows**, cache de pip e `concurrency`
+- `.github/workflows/ci.yml` — **matrix Ubuntu + Windows**, cache de pip (quando há requirements) e `concurrency`
 - Testes: `pytest` com cobertura mínima em 01–05 e 08–22; `python tests.py` (exit code ≠ 0 em falha) nos 06 e 07
 - Snippets 01–08: `main` protegida com ruleset (checks obrigatórios `quality (ubuntu-latest)` e `quality (windows-latest)`) e release `v0.1.0`
+- 32 `web-app-minimal`: HTML + JS + `node --test` (CI Ubuntu)
 - 31 (P&D) usa CI docs-only (`markdownlint`)
 
 ## Contato
